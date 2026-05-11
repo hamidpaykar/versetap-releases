@@ -1,6 +1,6 @@
 # VerseTap Releases
 
-Public release artifacts for [VerseTap](https://versetap.app) — a Mac menu bar app that surfaces Qur'anic verses in your moments of stillness.
+Public release artifacts for [VerseTap](https://getversetap.com) — a Mac menu bar app that surfaces Qur'anic verses in your moments of stillness.
 
 This repository holds **only the compiled `.dmg` binaries** so the public can fetch them and (in future versions) Sparkle can serve auto-updates. The source code lives in a private repository.
 
@@ -19,5 +19,5 @@ The DMG itself is downloadable without payment so you can preview the install ex
 
 ## Support
 
-- Bug reports & feedback: **hello@versetap.app**
+- Bug reports & feedback: **hello@getversetap.com**
 - Refunds: handled through Polar within 14 days of purchase
